@@ -6,7 +6,7 @@ This is the .cpp and .h of the UE5 project file. Once I get GitHub Desktop Ill u
 The test block in UE5 used a circle Actor with the actor component as the ADR.
 
 
-Enjo,
+Enjoy,
 Process Adhikari
 
 Youtube of the Simulation: youtube.com/watch?v=j5njd74LQCk&feature=youtu.be
