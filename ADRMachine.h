@@ -1,6 +1,6 @@
 //Name: ADRMachine.h 
 //November 30th 2026
-
+//Author: Process Adhikari
 //Description: This is the header file for the ADRMachine. It has the declarations needed to begin the ADR loop. We are using FAA salt and making the actual cycle in ADRMachine.cpp. This is a Actor Component so it will attach to a body actor.
 #pragma once
 
